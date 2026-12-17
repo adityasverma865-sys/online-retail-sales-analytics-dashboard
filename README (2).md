@@ -203,11 +203,11 @@ online-retail-analytics-dashboard/
 
 ## 👤 Author
 
-**[Your Name]**
+**Aditya S Verma**
 Built independently — data cleaning, data modeling, and dashboard design all done end-to-end.
 
-- GitHub: [add your link]
-- LinkedIn: [add your link]
+- GitHub: [www.linkedin.com/in/aditya-s-verma-748645241]
+- LinkedIn: [(https://github.com/adityasverma865-sys)]
 
 ## 📜 License / Attribution
 
